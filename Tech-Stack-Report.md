@@ -1,4 +1,4 @@
-# Technical Architecture Report Tech Stack
+# Tech Stack Report
 
 ## Table of Contents
 
