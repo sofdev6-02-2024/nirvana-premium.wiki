@@ -49,6 +49,10 @@ Query Params:
   - page: (Default 1) actual pagination page
   - pageSize: (Default 10) actual pagination page size
 
+Difficulty: Hard
+
+Link to Clickup: https://app.clickup.com/t/868aw7pz5
+
 Response:
 
 ```jsonc
@@ -333,6 +337,10 @@ Query Params:
   - page: (Default 1) actual pagination page
   - pageSize: (Default 10) actual pagination page size
 
+Difficulty: Hard
+
+Link to Clickup: https://app.clickup.com/t/868aw7q30
+
 Response:
 
 ```jsonc
@@ -369,6 +377,10 @@ Description: Retrieve a Job with Id
 
 Route Params:
   - jobId: The id of the Job
+
+Difficulty: Medium
+
+Link to Clickup: https://app.clickup.com/t/868aw7qcn
 
 Response:
 
