@@ -27,6 +27,35 @@ Data:
 }
 ```
 
+### POST /api/users-jobs/users/developer
+
+post a new developer
+
+Data:
+
+```jsonc
+{
+  "userId": "uuid of user",
+  "firstName": "firstName",
+  "lastName": "LastName",
+  "modality": "Developer modality preferred", // `Remote`, `Hybrid`, `On Site`, 
+  "yearsOfExperience": 5, // max 20
+  "salaryExpected": 10.50, // (double) `salary expected per hour
+  "location": "location of developer",
+  "profilePicture": "developer profile picture url" // (Opcional) possible null
+  "portfolioUrl": "developer portfolio url", // (Opcional) possible null
+  "specializationId": "uuid specialization",
+  "skills": [
+    "uuid skills",
+    "uuid skills",
+  ],
+  "spokenLanguages": [
+    "uuid of language",
+    "uuid of language"
+  ]
+}
+```
+
 ## Jobs
 
 ### GET /api/users-jobs/jobs
