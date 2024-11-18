@@ -9,6 +9,10 @@ Description: Get User by Identity Id
 Route Params:
   - identityId: The Identity Id of the User (Clerk)
 
+Difficulty: Medium
+
+Link to Clickup: https://app.clickup.com/t/868aw4ybx
+
 Response:
 ```jsonc
 {
@@ -26,6 +30,10 @@ Response:
 Auth: Open
 
 Description: Post a new user
+
+Difficulty: Medium
+
+Link to Clickup: https://app.clickup.com/t/868avr4h2
 
 Response:
 
@@ -91,6 +99,10 @@ Query Params:
   - page: (Default 1) actual pagination page
   - pageSize: (Default 10) actual pagination page size
 
+Difficulty: Hard
+
+Link to Clickup: https://app.clickup.com/t/868aw6b21
+
 Response:
 
 ```jsonc
@@ -134,6 +146,10 @@ Query Params:
   - page: (Default 1) actual pagination page
   - pageSize: (Default 10) actual pagination page size
 
+Difficulty: VeryHard
+
+Link to Clickup: https://app.clickup.com/t/868aw5xed
+
 Response:
 
 ```jsonc
@@ -169,6 +185,10 @@ Route Params:
   - recruiterId: The Id of the recruiter
   - jobId: The Id of the job
 
+Difficulty: Medium
+
+Link to clickup: https://app.clickup.com/t/868aw6dwn
+
 Response:
 
 ```json
@@ -186,6 +206,10 @@ Response:
 Auth: Default authentication
 
 Description: Post a new recruiter
+
+Difficulty: Medium
+
+Link to clickup: https://app.clickup.com/t/868avr57k
 
 Data:
 
@@ -206,6 +230,10 @@ Description: Update recruiter description
 
 Route Params:
   - recruiterId: The Id of the recruiter
+
+Difficulty: Easy
+
+Link to clickup: https://app.clickup.com/t/868aw6jyf
 
 Data:
 
