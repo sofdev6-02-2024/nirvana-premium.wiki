@@ -27,6 +27,8 @@ Auth: Open
 
 Description: Post a new user
 
+Response:
+
 ```jsonc
 {
   "identityId": "user identity id",
