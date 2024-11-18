@@ -35,6 +35,29 @@ Response:
 }
 ```
 
+**POST /api/users-jobs/jobs** - Post a new job
+
+Data:
+
+```jsonc
+{
+  "title": "job title",
+  "salaryPerHour": 75.0, // (double),
+  "schedule": "job schedule", // `Full Time` | `Part Time`
+  "modality": "job modality", // `Remote` | `On Site`
+  "location": "job location here", // Optional possible null,
+  "description": "job description here", // Min 50 characters,
+  "skills": [
+    "uuid skill",
+    "uuid skill"
+  ],
+  "languages": ["uuid language", "uuid language"],
+
+  "recruiterId": "Recruiter Id Job",
+  "specializationId": "Specialication Id Job"
+}
+```
+
 ## **Languages**
 
 **GET /api/users-jobs/languages** - Retrieve list of all languages
