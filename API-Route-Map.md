@@ -40,3 +40,29 @@ Response:
     }
  ]
 ```
+
+
+
+## **Job Post Form**
+
+**GET /api/users-jobs/jobs** - Post a new job
+
+Interface:
+
+```javascript
+type Schedule = 'FullTime' | 'PartTime';
+type Modality = 'Remote' | 'OnSite' | 'Hybrid';
+
+interface JobFormData {
+  title: string;
+  specialization: string; // UUID
+  salaryPerHour: number;
+  schedule: Schedule;
+  modality: Modality;
+  location: string;
+  description: string;
+  skills: string[]; // Array of UUIDs
+  languages: string[]; // Array of UUIDs
+  attachments?: File[];
+}
+```
