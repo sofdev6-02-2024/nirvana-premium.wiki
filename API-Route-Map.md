@@ -49,20 +49,23 @@ Response:
 
 Interface:
 
-```javascript
-type Schedule = 'FullTime' | 'PartTime';
-type Modality = 'Remote' | 'OnSite' | 'Hybrid';
-
-interface JobFormData {
-  title: string;
-  specialization: string; // UUID
-  salaryPerHour: number;
-  schedule: Schedule;
-  modality: Modality;
-  location: string;
-  description: string;
-  skills: string[]; // Array of UUIDs
-  languages: string[]; // Array of UUIDs
-  attachments?: string[]; //array of string links
+```json
+{
+  "title": "job title",
+  "specialization": "uuid specialization",
+  "salaryPerHour": 75,
+  "schedule": 0, //FullTime
+  "modality": 1, //Remote
+  "location": "job location here",
+  "description": "job description here",
+  "skills": [
+    "uuid skill",
+    "uuid skill"
+  ],
+  "languages": ["uuid language", "uuid language"],
+  "attachments": [
+    "link here",
+    "link here"
+  ]
 }
 ```
