@@ -34,8 +34,6 @@ Response:
 }
 ```
 
-## **Jobs**
-
 **GET /api/users-jobs/jobs/{jobId:guid}** - Retrieve a Job with Id
 
 Route Params:
