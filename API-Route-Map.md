@@ -76,7 +76,6 @@ Data:
     "uuid skill"
   ],
   "languages": ["uuid language", "uuid language"],
-
   "recruiterId": "Recruiter Id Job",
   "specializationId": "Specialication Id Job"
 }
