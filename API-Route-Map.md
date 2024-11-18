@@ -29,7 +29,7 @@ Data:
 }
 ```
 
-PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about
+### PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about
 
 Update recruiter description
 
