@@ -1,12 +1,20 @@
 ### 1. **Language**
 - **GET /languages** - Retrieve list of languages
-- **POST /languages** - Create a new language (`CreateLanguageDto`)
-- **GET /languages/{id}** - Retrieve specific language details (`LanguageDto`)
+  Response: [
+    {
+      "id": "uuid-language",
+      "name: "language_name"
+    }
+  ]
 
 ### 2. **Skill**
 - **GET /skills** - Retrieve list of skills
-- **POST /skills** - Create a new skill (`CreateSkillDto`)
-- **GET /skills/{id}** - Retrieve specific skill details (`SkillDto`)
+  Response: [
+    {
+      "id": "uuid-skill",
+      "name: "skill_name"
+    }
+  ]
 
 ### 3. **Role**
 - **GET /roles** - Retrieve list of user roles
