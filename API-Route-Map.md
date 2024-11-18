@@ -4,7 +4,7 @@
 
 Auth: Open
 
-Description: Post a new user
+Description: Post a new user 🔴
 
 ```jsonc
 {
@@ -16,7 +16,7 @@ Description: Post a new user
 
 ## Recruiters
 
-### GET /api/users-jobs/recruiters 
+### GET /api/users-jobs/recruiters 🟢
 
 Auth: Open
 
@@ -51,7 +51,7 @@ Response:
 }
 ```
 
-### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants 🔴 
 
 Auth: Recruiters
 
@@ -88,7 +88,7 @@ Response:
 }
 ```
 
-### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/stats
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/stats 🔴 
 
 Auth: Recruiters
 
@@ -106,7 +106,7 @@ Response:
 }
 ```
 
-### POST /api/users-jobs/recruiters
+### POST /api/users-jobs/recruiters 🔴 
 
 Auth: Default authentication
 
@@ -123,7 +123,7 @@ Data:
 }
 ```
 
-### PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about
+### PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about 🔴 
 
 Auth: Recruiters
 
@@ -139,7 +139,7 @@ Data:
 
 ## Developers
 
-### GET /api/users-jobs/developers/{developerId:guid}/applications
+### GET /api/users-jobs/developers/{developerId:guid}/applications 🔴 
 
 Auth: Developers
 
@@ -175,7 +175,7 @@ Response:
 }
 ```
 
-### GET /api/users-jobs/developers/{developerId:guid}/applications/stats
+### GET /api/users-jobs/developers/{developerId:guid}/applications/stats 🔴 
 
 Auth: Developers
 
@@ -193,7 +193,7 @@ Response:
 }
 ```
 
-### POST /api/users-jobs/developers
+### POST /api/users-jobs/developers 🔴 
 
 Auth: Default authentication
 
@@ -224,7 +224,7 @@ Data:
 }
 ```
 
-### PATCH /api/users-jobs/developers/{developerId:guid}/description
+### PATCH /api/users-jobs/developers/{developerId:guid}/description 🔴 
 
 Auth: Developers
 
@@ -240,7 +240,7 @@ Data:
 
 ## Jobs
 
-### GET /api/users-jobs/jobs
+### GET /api/users-jobs/jobs 🟢 
 
 Auth: Open
 
@@ -278,7 +278,7 @@ Response:
 }
 ```
 
-### GET /api/users-jobs/jobs/{jobId:guid}
+### GET /api/users-jobs/jobs/{jobId:guid} 🟢 
 
 Auth: Open
 
@@ -306,7 +306,7 @@ Response:
 }
 ```
 
-### GET /api/users-jobs/jobs/recruiter/{recruiterId:guid}
+### GET /api/users-jobs/jobs/recruiter/{recruiterId:guid} 🟢 
 
 Auth: Open
 
@@ -347,7 +347,7 @@ Response:
 }
 ```
 
-### POST /api/users-jobs/jobs
+### POST /api/users-jobs/jobs 🔴 
 
 Auth: Recruiter
 
@@ -373,7 +373,7 @@ Data:
 }
 ```
 
-### POST /api/users-jobs/jobs/{jobId}/apply
+### POST /api/users-jobs/jobs/{jobId}/apply 🔴 
 
 Auth: Developer
 
@@ -389,7 +389,7 @@ Data:
 
 ## Languages
 
-### GET /api/users-jobs/languages
+### GET /api/users-jobs/languages 🔴 
 
 Auth: Open
 
@@ -408,7 +408,7 @@ Response:
 
 ## Skills
 
-### GET /api/users-jobs/skills 
+### GET /api/users-jobs/skills 🔴 
 
 Auth: Open
 
@@ -427,7 +427,7 @@ Response:
 
 ## Specializations
 
-### GET /api/users-jobs/specializations
+### GET /api/users-jobs/specializations 🔴 
 
 Auth: Open
 
