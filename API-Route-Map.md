@@ -254,6 +254,10 @@ Description: Retrieve list of all Jobs applications of a developer with paginati
 Route Params:
   - developerId: The Id of the developer
 
+Difficulty: Very Hard
+
+Link to Clickup: https://app.clickup.com/t/868aw6pc3
+
 Query Params:
   - status: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
   - page: (Default 1) actual pagination page
@@ -290,8 +294,12 @@ Auth: Developers
 
 Description: Stats of a developer by Id
 
-Rouet params:
+Route params:
   - The Id of the develoepr
+
+Difficulty: Medium
+
+Link to Clickup: https://app.clickup.com/t/868aw6tcy
 
 Response:
 
@@ -310,6 +318,10 @@ Response:
 Auth: Default authentication
 
 Description: Post a new developer
+
+Difficulty: Very Hard
+
+Link to Clickup: https://app.clickup.com/t/868accurv
 
 Data:
 
@@ -344,6 +356,9 @@ Description: Update developer description
 
 Route Params:
   - developerId: The id of the developer
+
+Difficulty: Medium
+Link to clickup: https://app.clickup.com/t/868aw6xkd
 
 Data:
 
@@ -435,6 +450,10 @@ Auth: Recruiter
 
 Description: Post a new job
 
+Difficulty: Hard
+
+Link to Clickup: https://app.clickup.com/t/868aw7hjn
+
 Data:
 
 ```jsonc
@@ -464,6 +483,10 @@ Description: Apply to a existent job
 Route Params:
   - jobId: The id of the Job
 
+Difficulty: Normal
+
+Link to Clickup: https://app.clickup.com/t/868aw7j4f
+
 Data:
 
 ```json
@@ -479,6 +502,10 @@ Data:
 Auth: Open
 
 Description: Retrieve list of all languages
+
+Difficulty: Easy
+
+Link to Clickup: https://app.clickup.com/t/868aw7kya
 
 Response:
 
@@ -499,6 +526,10 @@ Auth: Open
 
 Description: Retrieve list of all skills
 
+Difficulty: Easy
+
+Link to Clickup: https://app.clickup.com/t/868aw7m8b
+
 Response:
 
 ```json
@@ -517,6 +548,10 @@ Response:
 Auth: Open
 
 Description: Retrieve list of all specilizations
+
+Difficulty: Easy
+
+Link to Clickup: https://app.clickup.com/t/868aw7mk2
 
 Response:
 
