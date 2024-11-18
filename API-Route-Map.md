@@ -211,6 +211,18 @@ Data:
 }
 ```
 
+### POST /api/users-jobs/jobs/{jobId}/apply
+
+apply to a existent job
+
+Data:
+
+```json
+{
+    "developerId": "uuid of developer"
+}
+```
+
 ## Recruiters
 
 ### GET /api/users-jobs/recruiters 
