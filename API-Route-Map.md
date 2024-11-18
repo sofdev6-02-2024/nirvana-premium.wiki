@@ -1,6 +1,8 @@
-## **Users**
+## Users
 
-### **POST /api/users-jobs/users** - Post a new user
+### POST /api/users-jobs/users
+
+Post a new user
 
 ```jsonc
 {
@@ -10,7 +12,9 @@
 }
 ```
 
-### **POST /api/users-jobs/users/recruiter** - Post a new recruiter
+### POST /api/users-jobs/users/recruiter
+
+Post a new recruiter
 
 Data:
 
@@ -23,9 +27,11 @@ Data:
 }
 ```
 
-## **Jobs**
+## Jobs
 
-### **GET /api/users-jobs/jobs** - Retrieve list of all Jobs with pagination
+### GET /api/users-jobs/jobs
+
+Retrieve list of all Jobs with pagination
 
 Query Params:
   - page: (Default 1) actual pagination page
@@ -59,7 +65,9 @@ Response:
 }
 ```
 
-### **GET /api/users-jobs/jobs/{jobId:guid}** - Retrieve a Job with Id
+### GET /api/users-jobs/jobs/{jobId:guid}
+
+Retrieve a Job with Id
 
 Route Params:
   - jobId: The id of the Job
@@ -83,7 +91,9 @@ Response:
 }
 ```
 
-### **GET /api/users-jobs/jobs/recruiter/{recruiterId:guid}** - Retrieve a list of jobs of a recruiter with pagination
+### GET /api/users-jobs/jobs/recruiter/{recruiterId:guid}
+
+Retrieve a list of jobs of a recruiter with pagination
 
 Route Params:
   - recruiterId: The recruiter id
@@ -120,7 +130,9 @@ Response:
 }
 ```
 
-### **POST /api/users-jobs/jobs** - Post a new job
+### POST /api/users-jobs/jobs
+
+Post a new job
 
 Data:
 
@@ -142,9 +154,11 @@ Data:
 }
 ```
 
-## **Recruiters**
+## Recruiters
 
-### **GET /api/users-jobs/recruiters** - Retrieve list of all Recruiters with pagination
+### GET /api/users-jobs/recruiters 
+
+Retrieve list of all Recruiters with pagination
 
 Query Params:
   - page: (Default 1) actual pagination page
@@ -175,9 +189,11 @@ Response:
 }
 ```
 
-## **Languages**
+## Languages
 
-### **GET /api/users-jobs/languages** - Retrieve list of all languages
+### GET /api/users-jobs/languages
+
+Retrieve list of all languages
 
 Response:
 
@@ -190,9 +206,11 @@ Response:
   ]
 ```
 
-## **Skills**
+## Skills
 
-### **GET /api/users-jobs/skills** - Retrieve list of all skills
+### GET /api/users-jobs/skills 
+
+Retrieve list of all skills
 
 Response:
 
@@ -205,9 +223,11 @@ Response:
  ]
 ```
 
-## **Specializations**
+## Specializations
 
-### **GET /api/users-jobs/specializations** - Retrieve list of all specilizations
+### GET /api/users-jobs/specializations
+
+Retrieve list of all specilizations
 
 Response:
 
