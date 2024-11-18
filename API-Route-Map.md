@@ -1,13 +1,13 @@
 ## Users
 
-### GET /api/users-jobs/users/{identityId:guid}
+### GET /api/users-jobs/users/{identityId:guid} 🔴
 
 Auth: Default Authentication
 
 Description: Get User by Identity Id
 
 Route Params:
-  - identityId: The Identity Id of the User (Clerck)
+  - identityId: The Identity Id of the User (Clerk)
 
 Response:
 ```jsonc
@@ -441,7 +441,7 @@ Response:
       "id": "uuid skill",
       "name": "skill name"
     }
- ]
+]
 ```
 
 ## Specializations
@@ -460,5 +460,5 @@ Response:
       "id": "uuid specialization",
       "name": "speclization name"
     }
- ]
+]
 ```
