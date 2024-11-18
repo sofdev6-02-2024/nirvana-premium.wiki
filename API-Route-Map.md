@@ -74,7 +74,7 @@ Response:
 }
 ```
 
-### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants 🔴 
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid} 🔴 
 
 Auth: Recruiters
 
@@ -89,25 +89,24 @@ Response:
 
 ```jsonc
 {
-  "items": [
-    {
-      "id": "uuid of application",
-      "status": "Application status", // `Published`,  `Viewed`, `Accepted`, `Rejected`
-      "jobId": "uuid of job",
-      "jobTitle": "Title of the job",
+  "jobId": "uuid of job",
+  "jobTitle": "Title of the job",
+  "developers": {
+    "items": [
       "developerId": "uuid of the applicant developer",
       "developerProfileUrl": "link url of the profile picture of the developer",
       "developerName": "The name of the developer",
       "developerLastName": "The last name of the developer",
+      "status": "Application status", // `Published`,  `Viewed`, `Accepted`, `Rejected`
       "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
       "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
-    },
-  ],
-  "page": "selected page",
-  "pageSize": "size of the selected page",
-  "totalCount": "total number of jobs",
-  "hasNextPage": true, // (boolean) | if there are a next page
-  "hasPreviousPage": true // (boolean) | if there are a previous page
+    ],
+    "page": "selected page",
+    "pageSize": "size of the selected page",
+    "totalCount": "total number of jobs",
+    "hasNextPage": true, // (boolean) | if there are a next page
+    "hasPreviousPage": true // (boolean) | if there are a previous page
+  },
 }
 ```
 
