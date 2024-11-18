@@ -1,6 +1,6 @@
 ## **Jobs**
 
-**GET /api/users-jobs/jobs** - Retrieve list of Jobs
+**GET /api/users-jobs/jobs** - Retrieve list of Jobs with pagination
 
 Query Params:
   - page: (Default 1) actual pagination page
@@ -84,6 +84,21 @@ Response:
     {
       "id": "uuid skill",
       "name": "skill name"
+    }
+ ]
+```
+
+## **Specializations"
+
+**GET /api/users-jobs/specializations** - Retrieve list of all specilizations
+
+Response:
+
+```json
+[
+    {
+      "id": "uuid specialization",
+      "name": "speclization name"
     }
  ]
 ```
