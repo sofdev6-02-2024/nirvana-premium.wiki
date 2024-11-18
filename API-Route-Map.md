@@ -16,6 +16,8 @@ Response:
   "role": "user role", // `Recruiter` | `Developer`
   "email": "user email",
   "doOnboarding": true // (bollean) true if the user already to the onboarding
+  "developerId": "developer uuid" // (Opcional) possible null
+  "recruiterId": "recruiter uuid" // (Opcional) possible null
 }
 ```
 
