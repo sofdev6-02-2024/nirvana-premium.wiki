@@ -1,3 +1,28 @@
+## **Users**
+
+**POST /api/users-jobs/users** - Post a new user
+
+```jsonc
+{
+  "identityId": "user identity id",
+  "role": "user role", // `Recruiter` | `Developer`,
+  "email": "user email"
+}
+```
+
+**POST /api/users-jobs/users/recruiter** - Post a new recruiter
+
+Data:
+
+```json
+{
+  "userId": "uuid of the user"
+  "name": "company name",
+  "location": "company location",
+  "profilePicture": "link"
+}
+```
+
 ## **Jobs**
 
 **GET /api/users-jobs/jobs** - Retrieve list of all Jobs with pagination
