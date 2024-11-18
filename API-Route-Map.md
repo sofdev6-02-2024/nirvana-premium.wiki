@@ -14,6 +14,39 @@ Post a new user
 
 ## Recruiters
 
+### GET /api/users-jobs/recruiters 
+
+Retrieve list of all Recruiters with pagination
+
+Query Params:
+  - page: (Default 1) actual pagination page
+  - pageSize: (Default 10) actual pagination page size
+
+Response:
+
+```jsonc
+{
+  "items": [
+    {
+       "id": "recruiter uuid",
+       "name": "recruiter name",
+       "location": "recruiter location", // string? | posible null
+       "description": "recruiter description", // string? | possible null
+       "profilePictureUrl": "recruiter profile picture Url", // string? | possible null
+       "isVerified": true, // (boolean)
+       "userId": "the user uuid",
+       "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
+       "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
+    },
+  ],
+  "page": "selected page",
+  "pageSize": "size of the selected page",
+  "totalCount": "total number of jobs",
+  "hasNextPage": true, // (boolean) | if there are a next page
+  "hasPreviousPage": true // (boolean) | if there are a previous page
+}
+```
+
 ### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants
 
 Retrieve list of all Jobs applicants of a recruiter with pagination
@@ -321,41 +354,6 @@ Data:
 ```json
 {
     "developerId": "uuid of developer"
-}
-```
-
-## Recruiters
-
-### GET /api/users-jobs/recruiters 
-
-Retrieve list of all Recruiters with pagination
-
-Query Params:
-  - page: (Default 1) actual pagination page
-  - pageSize: (Default 10) actual pagination page size
-
-Response:
-
-```jsonc
-{
-  "items": [
-    {
-       "id": "recruiter uuid",
-       "name": "recruiter name",
-       "location": "recruiter location", // string? | posible null
-       "description": "recruiter description", // string? | possible null
-       "profilePictureUrl": "recruiter profile picture Url", // string? | possible null
-       "isVerified": true, // (boolean)
-       "userId": "the user uuid",
-       "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
-       "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
-    },
-  ],
-  "page": "selected page",
-  "pageSize": "size of the selected page",
-  "totalCount": "total number of jobs",
-  "hasNextPage": true, // (boolean) | if there are a next page
-  "hasPreviousPage": true // (boolean) | if there are a previous page
 }
 ```
 
