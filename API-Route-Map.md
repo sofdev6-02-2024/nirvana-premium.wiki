@@ -280,7 +280,7 @@ Response:
 
 ### GET /api/users-jobs/jobs/{jobId:guid}
 
-Auth: Default Authentication
+Auth: Open
 
 Description: Retrieve a Job with Id
 
