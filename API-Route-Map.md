@@ -63,6 +63,6 @@ interface JobFormData {
   description: string;
   skills: string[]; // Array of UUIDs
   languages: string[]; // Array of UUIDs
-  attachments?: File[];
+  attachments?: string[]; //array of string links
 }
 ```
