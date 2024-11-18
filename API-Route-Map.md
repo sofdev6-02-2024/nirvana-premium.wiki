@@ -12,7 +12,9 @@ Post a new user
 }
 ```
 
-### POST /api/users-jobs/users/recruiter
+## Developers
+
+### POST /api/users-jobs/recruiters
 
 Post a new recruiter
 
@@ -27,7 +29,21 @@ Data:
 }
 ```
 
-### POST /api/users-jobs/users/developer
+PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about
+
+Update recruiter description
+
+Data:
+
+```json
+{
+  "about": "Markdown About of Recruiter"
+}
+```
+
+## Developers
+
+### POST /api/users-jobs/developers
 
 post a new developer
 
@@ -53,6 +69,18 @@ Data:
     "uuid of language",
     "uuid of language"
   ]
+}
+```
+
+### PATCH /api/users-jobs/developers/{developerId:guid}/description
+
+update developer description
+
+Data:
+
+```json
+{
+  "description": "Markdown CV of Developer"
 }
 ```
 
