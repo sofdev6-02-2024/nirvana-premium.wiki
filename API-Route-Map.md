@@ -74,6 +74,47 @@ Response:
 }
 ```
 
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/jobs 🔴
+
+Auth: Open
+
+Description: Retrieve a list of jobs of a recruiter with pagination
+
+Route Params:
+  - recruiterId: The recruiter id
+
+Query Params:
+  - page: (Default 1) actual pagination page
+  - pageSize: (Default 10) actual pagination page size
+
+Response:
+
+```jsonc
+{
+  "items": [
+    {
+       "id": "job uuid",
+       "title": "job title",
+       "salaryPerHour": 0.00, // (double) | job salary per hour
+       "schedule": "job schedule", //  `Full Time` | `Part Time`
+       "modality": "job modality", // `Remote` | `On Site`
+       "status": "job status", // `Open` | `In Progress` | `For Review` | `Done`
+       "description": "job description", // string? | possible null
+       "location": "job location", // string? | posible null
+       "recruiterId": "job recruiter uuid",
+       "recruiterLogo": "job recruiter url logo", // string? | posible null
+       "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
+       "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
+    },
+  ],
+  "page": "selected page",
+  "pageSize": "size of the selected page",
+  "totalCount": "total number of jobs",
+  "hasNextPage": true, // (boolean) | if there are a next page
+  "hasPreviousPage": true // (boolean) | if there are a previous page
+}
+```
+
 ### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid} 🔴 
 
 Auth: Recruiters
@@ -114,14 +155,15 @@ Response:
 }
 ```
 
-### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/stats 🔴 
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid}/stats 🔴 
 
 Auth: Recruiters
 
-Description: Stats of the recruiter applicants
+Description: Stats of the recruiter applicants in a specific job
 
 Route Params:
   - recruiterId: The Id of the recruiter
+  - jobId: The Id of the job
 
 Response:
 
@@ -177,6 +219,9 @@ Auth: Developers
 
 Description: Retrieve list of all Jobs applications of a developer with pagination
 
+Route Params:
+  - developerId: The Id of the developer
+
 Query Params:
   - status: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
   - page: (Default 1) actual pagination page
@@ -211,7 +256,10 @@ Response:
 
 Auth: Developers
 
-Description: Stats of a developer
+Description: Stats of a developer by Id
+
+Rouet params:
+  - The Id of the develoepr
 
 Response:
 
@@ -261,6 +309,9 @@ Data:
 Auth: Developers
 
 Description: Update developer description
+
+Route Params:
+  - developerId: The id of the developer
 
 Data:
 
@@ -338,47 +389,6 @@ Response:
 }
 ```
 
-### GET /api/users-jobs/jobs/recruiter/{recruiterId:guid} 🟢 
-
-Auth: Open
-
-Description: Retrieve a list of jobs of a recruiter with pagination
-
-Route Params:
-  - recruiterId: The recruiter id
-
-Query Params:
-  - page: (Default 1) actual pagination page
-  - pageSize: (Default 10) actual pagination page size
-
-Response:
-
-```jsonc
-{
-  "items": [
-    {
-       "id": "job uuid",
-       "title": "job title",
-       "salaryPerHour": 0.00, // (double) | job salary per hour
-       "schedule": "job schedule", //  `Full Time` | `Part Time`
-       "modality": "job modality", // `Remote` | `On Site`
-       "status": "job status", // `Open` | `In Progress` | `For Review` | `Done`
-       "description": "job description", // string? | possible null
-       "location": "job location", // string? | posible null
-       "recruiterId": "job recruiter uuid",
-       "recruiterLogo": "job recruiter url logo", // string? | posible null
-       "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
-       "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
-    },
-  ],
-  "page": "selected page",
-  "pageSize": "size of the selected page",
-  "totalCount": "total number of jobs",
-  "hasNextPage": true, // (boolean) | if there are a next page
-  "hasPreviousPage": true // (boolean) | if there are a previous page
-}
-```
-
 ### POST /api/users-jobs/jobs 🔴 
 
 Auth: Recruiter
@@ -410,6 +420,9 @@ Data:
 Auth: Developer
 
 Description: Apply to a existent job
+
+Route Params:
+  - jobId: The id of the Job
 
 Data:
 
