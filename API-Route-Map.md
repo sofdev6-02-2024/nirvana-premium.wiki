@@ -1,5 +1,24 @@
 ## Users
 
+### GET /api/users-jobs/users/{identityId:guid}
+
+Auth: Default Authentication
+
+Description: Get User by Identity Id
+
+Route Params:
+  - identityId: The Identity Id of the User (Clerck)
+
+Response:
+```jsonc
+{
+  "id": "user uuid",
+  "role": "user role", // `Recruiter` | `Developer`
+  "email": "user email",
+  "doOnboarding": true // (bollean) true if the user already to the onboarding
+}
+```
+
 ### POST /api/users-jobs/users 🔴 
 
 Auth: Open
