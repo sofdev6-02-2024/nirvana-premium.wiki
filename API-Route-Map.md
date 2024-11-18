@@ -1,10 +1,10 @@
 ## Users
 
-### POST /api/users-jobs/users
+### POST /api/users-jobs/users 🔴 
 
 Auth: Open
 
-Description: Post a new user 🔴
+Description: Post a new user
 
 ```jsonc
 {
