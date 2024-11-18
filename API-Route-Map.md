@@ -1,20 +1,26 @@
 ### 1. **Language**
 - **GET /languages** - Retrieve list of languages
-  Response: [
+  Response: 
+```json
+  [
     {
-      "id": "uuid-language",
-      "name: "language_name"
+      "id": "uuid language",
+      "name": "language name",
     }
   ]
+```
 
 ### 2. **Skill**
 - **GET /skills** - Retrieve list of skills
-  Response: [
+  Response: 
+```json
+[
     {
-      "id": "uuid-skill",
-      "name: "skill_name"
+      "id": "uuid skill",
+      "name": "skill name"
     }
-  ]
+ ]
+```
 
 ### 3. **Role**
 - **GET /roles** - Retrieve list of user roles
