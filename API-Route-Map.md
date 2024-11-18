@@ -14,6 +14,57 @@ Post a new user
 
 ## Recruiters
 
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants
+
+Retrieve list of all Jobs applicants of a recruiter with pagination
+
+Query Params:
+  - status: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
+  - page: (Default 1) actual pagination page
+  - pageSize: (Default 10) actual pagination page size
+
+Response:
+
+```jsonc
+{
+  "items": [
+    {
+      "id": "uuid of application",
+      "status": "Application status", // `Published`,  `Viewed`, `Accepted`, `Rejected`
+      "jobId": "uuid of job",
+      "jobTitle": "Title of the job",
+      "developerId": "uuid of the applicant developer",
+      "developerProfileUrl": "link url of the profile picture of the developer",
+      "developerName": "The name of the developer",
+      "developerLastName": "The last name of the developer",
+      "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
+      "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
+    },
+  ],
+  "page": "selected page",
+  "pageSize": "size of the selected page",
+  "totalCount": "total number of jobs",
+  "hasNextPage": true, // (boolean) | if there are a next page
+  "hasPreviousPage": true // (boolean) | if there are a previous page
+}
+```
+
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/stats
+
+Stats of the recruiter applicants
+
+Response:
+
+```json
+{
+  "total": 45,
+  "pending": 20,
+  "accepted": 15,
+  "rejected": 8,
+  "viewed": 2
+}
+```
+
 ### POST /api/users-jobs/recruiters
 
 Post a new recruiter
@@ -61,8 +112,11 @@ Response:
       "id": "uuid of application",
       "status": "Application status", // `Published`,  `Viewed`, `Accepted`, `Rejected`
       "jobId": "uuid of job",
+      "jobTitle": "Title of the job",
       "recruiterId": "uuid of the recruiter of the job",
-      "appliedAt": "2012-04-21T18:25:43-05:00", // applied at DateTime
+      "recruiterName": "Recruiter name",
+      "recruiterProfileUrl": "link url of the profile picture of the recruiter",
+      "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
       "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
     },
   ],
@@ -74,7 +128,7 @@ Response:
 }
 ```
 
-### GET /api/users-jobs/developers/{developerId}/applications/stats
+### GET /api/users-jobs/developers/{developerId:guid}/applications/stats
 
 Stats of a developer
 
