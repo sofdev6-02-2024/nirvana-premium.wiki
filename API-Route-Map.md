@@ -82,11 +82,11 @@ Response:
 
 ```json
 {
-    "total": 45,
-    "pending": 20,
-    "accepted": 15,
-    "rejected": 8,
-    "viewed": 2
+  "total": 45,
+  "pending": 20,
+  "accepted": 15,
+  "rejected": 8,
+  "viewed": 2
 }
 ```
 
