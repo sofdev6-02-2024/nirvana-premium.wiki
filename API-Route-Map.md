@@ -22,7 +22,6 @@ Response:
        "location": "job location", // string? | posible null
        "recruiterId": "job recruiter uuid",
        "recruiterLogo": "job recruiter url logo", // string? | posible null
-
        "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
        "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
     },
@@ -34,6 +33,33 @@ Response:
   "hasPreviousPage": true // (boolean) | if there are a previous page
 }
 ```
+
+## **Jobs**
+
+**GET /api/users-jobs/jobs/{jobId:guid}** - Retrieve a Job with Id
+
+Route Params:
+  - jobId: The id of the Job
+
+Response:
+
+```jsonc
+{
+  "id": "job uuid",
+  "title": "job title",
+  "salaryPerHour": 0.00, // (double) | job salary per hour
+  "schedule": "job schedule", //  `Full Time` | `Part Time`
+  "modality": "job modality", // `Remote` | `On Site`
+  "status": "job status", // `Open` | `In Progress` | `For Review` | `Done`
+  "description": "job description", // string? | possible null
+  "location": "job location", // string? | posible null
+  "recruiterId": "job recruiter uuid",
+  "recruiterLogo": "job recruiter url logo", // string? | posible null
+  "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
+  "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
+}
+```
+
 
 **POST /api/users-jobs/jobs** - Post a new job
 
@@ -88,7 +114,7 @@ Response:
  ]
 ```
 
-## **Specializations"
+## **Specializations**
 
 **GET /api/users-jobs/specializations** - Retrieve list of all specilizations
 
