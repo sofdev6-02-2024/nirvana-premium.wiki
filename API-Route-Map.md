@@ -80,6 +80,10 @@ Auth: Recruiters
 
 Desciption: Retrieve list of all Jobs applicants of a recruiter with pagination
 
+Route Params:
+  - recruiterId: The Id of the Recruiter
+  - jobId: The Id of the job of the recruiter
+
 Query Params:
   - status: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
   - page: (Default 1) actual pagination page
@@ -116,6 +120,9 @@ Auth: Recruiters
 
 Description: Stats of the recruiter applicants
 
+Route Params:
+  - recruiterId: The Id of the recruiter
+
 Response:
 
 ```json
@@ -150,6 +157,9 @@ Data:
 Auth: Recruiters
 
 Description: Update recruiter description
+
+Route Params:
+  - recruiterId: The Id of the recruiter
 
 Data:
 
