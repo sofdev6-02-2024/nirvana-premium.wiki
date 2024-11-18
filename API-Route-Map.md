@@ -2,7 +2,9 @@
 
 ### POST /api/users-jobs/users
 
-Post a new user
+Auth: Open
+
+Description: Post a new user
 
 ```jsonc
 {
@@ -16,7 +18,9 @@ Post a new user
 
 ### GET /api/users-jobs/recruiters 
 
-Retrieve list of all Recruiters with pagination
+Auth: Open
+
+Description: Retrieve list of all Recruiters with pagination
 
 Query Params:
   - page: (Default 1) actual pagination page
@@ -49,7 +53,9 @@ Response:
 
 ### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants
 
-Retrieve list of all Jobs applicants of a recruiter with pagination
+Auth: Recruiters
+
+Desciption: Retrieve list of all Jobs applicants of a recruiter with pagination
 
 Query Params:
   - status: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
@@ -84,7 +90,9 @@ Response:
 
 ### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/stats
 
-Stats of the recruiter applicants
+Auth: Recruiters
+
+Description: Stats of the recruiter applicants
 
 Response:
 
@@ -100,7 +108,9 @@ Response:
 
 ### POST /api/users-jobs/recruiters
 
-Post a new recruiter
+Auth: Default authentication
+
+Description: Post a new recruiter
 
 Data:
 
@@ -115,7 +125,9 @@ Data:
 
 ### PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about
 
-Update recruiter description
+Auth: Recruiters
+
+Description: Update recruiter description
 
 Data:
 
@@ -129,7 +141,9 @@ Data:
 
 ### GET /api/users-jobs/developers/{developerId:guid}/applications
 
-Retrieve list of all Jobs applications of a developer with pagination
+Auth: Developers
+
+Description: Retrieve list of all Jobs applications of a developer with pagination
 
 Query Params:
   - status: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
@@ -163,7 +177,9 @@ Response:
 
 ### GET /api/users-jobs/developers/{developerId:guid}/applications/stats
 
-Stats of a developer
+Auth: Developers
+
+Description: Stats of a developer
 
 Response:
 
@@ -179,7 +195,9 @@ Response:
 
 ### POST /api/users-jobs/developers
 
-post a new developer
+Auth: Default authentication
+
+Description: Post a new developer
 
 Data:
 
@@ -208,7 +226,9 @@ Data:
 
 ### PATCH /api/users-jobs/developers/{developerId:guid}/description
 
-update developer description
+Auth: Developers
+
+Description: Update developer description
 
 Data:
 
@@ -222,7 +242,9 @@ Data:
 
 ### GET /api/users-jobs/jobs
 
-Retrieve list of all Jobs with pagination
+Auth: Open
+
+Description: Retrieve list of all Jobs with pagination
 
 Query Params:
   - page: (Default 1) actual pagination page
@@ -258,7 +280,9 @@ Response:
 
 ### GET /api/users-jobs/jobs/{jobId:guid}
 
-Retrieve a Job with Id
+Auth: Default Authentication
+
+Description: Retrieve a Job with Id
 
 Route Params:
   - jobId: The id of the Job
@@ -284,7 +308,9 @@ Response:
 
 ### GET /api/users-jobs/jobs/recruiter/{recruiterId:guid}
 
-Retrieve a list of jobs of a recruiter with pagination
+Auth: Open
+
+Description: Retrieve a list of jobs of a recruiter with pagination
 
 Route Params:
   - recruiterId: The recruiter id
@@ -323,7 +349,9 @@ Response:
 
 ### POST /api/users-jobs/jobs
 
-Post a new job
+Auth: Recruiter
+
+Description: Post a new job
 
 Data:
 
@@ -347,7 +375,9 @@ Data:
 
 ### POST /api/users-jobs/jobs/{jobId}/apply
 
-apply to a existent job
+Auth: Developer
+
+Description: Apply to a existent job
 
 Data:
 
@@ -361,7 +391,9 @@ Data:
 
 ### GET /api/users-jobs/languages
 
-Retrieve list of all languages
+Auth: Open
+
+Description: Retrieve list of all languages
 
 Response:
 
@@ -378,7 +410,9 @@ Response:
 
 ### GET /api/users-jobs/skills 
 
-Retrieve list of all skills
+Auth: Open
+
+Description: Retrieve list of all skills
 
 Response:
 
@@ -395,7 +429,9 @@ Response:
 
 ### GET /api/users-jobs/specializations
 
-Retrieve list of all specilizations
+Auth: Open
+
+Description: Retrieve list of all specilizations
 
 Response:
 
