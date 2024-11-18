@@ -12,7 +12,7 @@ Post a new user
 }
 ```
 
-## Developers
+## Recruiters
 
 ### POST /api/users-jobs/recruiters
 
@@ -42,6 +42,53 @@ Data:
 ```
 
 ## Developers
+
+### GET /api/users-jobs/developers/{developerId:guid}/applications
+
+Retrieve list of all Jobs applications of a developer with pagination
+
+Query Params:
+  - status: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
+  - page: (Default 1) actual pagination page
+  - pageSize: (Default 10) actual pagination page size
+
+Response:
+
+```jsonc
+{
+  "items": [
+    {
+      "id": "uuid of application",
+      "status": "Application status", // `Published`,  `Viewed`, `Accepted`, `Rejected`
+      "jobId": "uuid of job",
+      "recruiterId": "uuid of the recruiter of the job",
+      "appliedAt": "2012-04-21T18:25:43-05:00", // applied at DateTime
+      "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
+    },
+  ],
+  "page": "selected page",
+  "pageSize": "size of the selected page",
+  "totalCount": "total number of jobs",
+  "hasNextPage": true, // (boolean) | if there are a next page
+  "hasPreviousPage": true // (boolean) | if there are a previous page
+}
+```
+
+### GET /api/users-jobs/developers/{developerId}/applications/stats
+
+Stats of a developer
+
+Response:
+
+```json
+{
+    "total": 45,
+    "pending": 20,
+    "accepted": 15,
+    "rejected": 8,
+    "viewed": 2
+}
+```
 
 ### POST /api/users-jobs/developers
 
