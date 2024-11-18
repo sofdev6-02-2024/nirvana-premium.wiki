@@ -58,6 +58,42 @@ Response:
 }
 ```
 
+**GET /api/users-jobs/jobs/recruiter/{recruiterId:guid}** - Retrieve a list of jobs of a recruiter with pagination
+
+Route Params:
+  - recruiterId: The recruiter id
+
+Query Params:
+  - page: (Default 1) actual pagination page
+  - pageSize: (Default 10) actual pagination page size
+
+Response:
+
+```jsonc
+{
+  "items": [
+    {
+       "id": "job uuid",
+       "title": "job title",
+       "salaryPerHour": 0.00, // (double) | job salary per hour
+       "schedule": "job schedule", //  `Full Time` | `Part Time`
+       "modality": "job modality", // `Remote` | `On Site`
+       "status": "job status", // `Open` | `In Progress` | `For Review` | `Done`
+       "description": "job description", // string? | possible null
+       "location": "job location", // string? | posible null
+       "recruiterId": "job recruiter uuid",
+       "recruiterLogo": "job recruiter url logo", // string? | posible null
+       "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
+       "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
+    },
+  ],
+  "page": "selected page",
+  "pageSize": "size of the selected page",
+  "totalCount": "total number of jobs",
+  "hasNextPage": true, // (boolean) | if there are a next page
+  "hasPreviousPage": true // (boolean) | if there are a previous page
+}
+```
 
 **POST /api/users-jobs/jobs** - Post a new job
 
