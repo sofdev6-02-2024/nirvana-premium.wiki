@@ -470,7 +470,7 @@
 
 ## Languages
 
-### GET /api/users-jobs/languages 🔴
+### GET /api/users-jobs/languages 🟢
 
 - **Auth**: Open
 - **Description**: Retrieve list of all languages
