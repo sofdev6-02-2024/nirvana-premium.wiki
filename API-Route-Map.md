@@ -490,7 +490,7 @@
 
 ## Skills
 
-### GET /api/users-jobs/skills 🔴
+### GET /api/users-jobs/skills 🟢
 
 - **Auth**: Open
 - **Description**: Retrieve list of all skills
@@ -510,7 +510,7 @@
 
 ## Specializations
 
-### GET /api/users-jobs/specializations 🔴
+### GET /api/users-jobs/specializations 🟢
 
 - **Auth**: Open
 - **Description**: Retrieve list of all specilizations
