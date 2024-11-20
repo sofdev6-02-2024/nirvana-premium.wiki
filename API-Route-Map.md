@@ -1,46 +1,44 @@
+# Endpoints
+
 ## Users
 
 ### GET /api/users-jobs/users/{identityId:guid} 🔴
 
-Auth: Default Authentication
+- **Auth**: Default Authentication
+- **Description**: Get User by Identity Id
+- **Difficulty**: Medium
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw4ybx)
 
-Description: Get User by Identity Id
+**Route Params**:
 
-Route Params:
-  - identityId: The Identity Id of the User (Clerk)
+- `identityId`: The Identity Id of the User (Clerk)
 
-Difficulty: Medium
+**Response**:
 
-Link to Clickup: https://app.clickup.com/t/868aw4ybx
-
-Response:
 ```jsonc
 {
   "id": "user uuid",
   "role": "user role", // `Recruiter` | `Developer`
   "email": "user email",
-  "doOnboarding": true // (bollean) true if the user already to the onboarding
-  "developerId": "developer uuid" // (Opcional) possible null
-  "recruiterId": "recruiter uuid" // (Opcional) possible null
+  "doOnboarding": true, // (boolean) true if the user already to the onboarding
+  "developerId": "developer uuid", // (Optional) possible null
+  "recruiterId": "recruiter uuid" // (Optional) possible null
 }
 ```
 
-### POST /api/users-jobs/users 🔴 
+### POST /api/users-jobs/users 🔴
 
-Auth: Open
+- **Auth**: Open
+- **Description**: Post a new user
+- **Difficulty**: Medium
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868avr4h2)
 
-Description: Post a new user
-
-Difficulty: Medium
-
-Link to Clickup: https://app.clickup.com/t/868avr4h2
-
-Response:
+**Response**:
 
 ```jsonc
 {
   "identityId": "user identity id",
-  "role": "user role", // `Recruiter` | `Developer`,
+  "role": "user role", // `Recruiter` | `Developer`
   "email": "user email"
 }
 ```
@@ -49,19 +47,17 @@ Response:
 
 ### GET /api/users-jobs/recruiters 🟢
 
-Auth: Open
+- **Auth**: Open
+- **Description**: Retrieve list of all Recruiters with pagination
+- **Difficulty**: Hard
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw7pz5)
 
-Description: Retrieve list of all Recruiters with pagination
+**Query Params**:
 
-Query Params:
-  - page: (Default 1) actual pagination page
-  - pageSize: (Default 10) actual pagination page size
+- `page`: (Default 1) actual pagination page
+- `pageSize`: (Default 10) actual pagination page size
 
-Difficulty: Hard
-
-Link to Clickup: https://app.clickup.com/t/868aw7pz5
-
-Response:
+**Response**:
 
 ```jsonc
 {
@@ -69,41 +65,40 @@ Response:
     {
        "id": "recruiter uuid",
        "name": "recruiter name",
-       "location": "recruiter location", // string? | posible null
+       "location": "recruiter location", // string? | possible null
        "description": "recruiter description", // string? | possible null
        "profilePictureUrl": "recruiter profile picture Url", // string? | possible null
        "isVerified": true, // (boolean)
        "userId": "the user uuid",
        "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
        "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
-    },
+    }
   ],
   "page": "selected page",
   "pageSize": "size of the selected page",
   "totalCount": "total number of jobs",
-  "hasNextPage": true, // (boolean) | if there are a next page
-  "hasPreviousPage": true // (boolean) | if there are a previous page
+  "hasNextPage": true, // (boolean) | if there is a next page
+  "hasPreviousPage": true // (boolean) | if there is a previous page
 }
 ```
 
 ### GET /api/users-jobs/recruiters/{recruiterId:guid}/jobs 🔴
 
-Auth: Open
+- **Auth**: Open
+- **Description**: Retrieve a list of jobs of a recruiter with pagination
+- **Difficulty**: Hard
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw6b21)
 
-Description: Retrieve a list of jobs of a recruiter with pagination
+**Route Params**:
 
-Route Params:
-  - recruiterId: The recruiter id
+- `recruiterId`: The recruiter id
 
-Query Params:
-  - page: (Default 1) actual pagination page
-  - pageSize: (Default 10) actual pagination page size
+**Query Params**:
 
-Difficulty: Hard
+- `page`: (Default 1) actual pagination page
+- `pageSize`: (Default 10) actual pagination page size
 
-Link to Clickup: https://app.clickup.com/t/868aw6b21
-
-Response:
+**Response**:
 
 ```jsonc
 {
@@ -112,45 +107,44 @@ Response:
        "id": "job uuid",
        "title": "job title",
        "salaryPerHour": 0.00, // (double) | job salary per hour
-       "schedule": "job schedule", //  `Full Time` | `Part Time`
+       "schedule": "job schedule", // `Full Time` | `Part Time`
        "modality": "job modality", // `Remote` | `On Site`
        "status": "job status", // `Open` | `In Progress` | `For Review` | `Done`
        "description": "job description", // string? | possible null
-       "location": "job location", // string? | posible null
+       "location": "job location", // string? | possible null
        "recruiterId": "job recruiter uuid",
-       "recruiterLogo": "job recruiter url logo", // string? | posible null
+       "recruiterLogo": "job recruiter url logo", // string? | possible null
        "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
        "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
-    },
+    }
   ],
   "page": "selected page",
   "pageSize": "size of the selected page",
   "totalCount": "total number of jobs",
-  "hasNextPage": true, // (boolean) | if there are a next page
-  "hasPreviousPage": true // (boolean) | if there are a previous page
+  "hasNextPage": true, // (boolean) | if there is a next page
+  "hasPreviousPage": true // (boolean) | if there is a previous page
 }
 ```
 
-### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid} 🔴 
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid} 🔴
 
-Auth: Recruiters
+- **Auth**: Recruiters
+- **Description**: Retrieve list of all Jobs applicants of a recruiter with pagination
+- **Difficulty**: Very Hard
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw5xed)
 
-Desciption: Retrieve list of all Jobs applicants of a recruiter with pagination
+**Route Params**:
 
-Route Params:
-  - recruiterId: The Id of the Recruiter
-  - jobId: The Id of the job of the recruiter
+- `recruiterId`: The Id of the Recruiter
+- `jobId`: The Id of the job of the recruiter
 
-Query Params:
-  - status: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
-  - page: (Default 1) actual pagination page
-  - pageSize: (Default 10) actual pagination page size
+**Query Params**:
 
-Difficulty: VeryHard
+- `status`: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
+- `page`: (Default 1) actual pagination page
+- `pageSize`: (Default 10) actual pagination page size
 
-Link to Clickup: https://app.clickup.com/t/868aw5xed
-
-Response:
+**Response**:
 
 ```jsonc
 {
@@ -158,38 +152,38 @@ Response:
   "jobTitle": "Title of the job",
   "developers": {
     "items": [
-      "developerId": "uuid of the applicant developer",
-      "developerProfileUrl": "link url of the profile picture of the developer",
-      "developerName": "The name of the developer",
-      "developerLastName": "The last name of the developer",
-      "status": "Application status", // `Published`,  `Viewed`, `Accepted`, `Rejected`
-      "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
-      "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
+      {
+        "developerId": "uuid of the applicant developer",
+        "developerProfileUrl": "link url of the profile picture of the developer",
+        "developerName": "The name of the developer",
+        "developerLastName": "The last name of the developer",
+        "status": "Application status", // `Published`, `Viewed`, `Accepted`, `Rejected`
+        "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
+        "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
+      }
     ],
     "page": "selected page",
     "pageSize": "size of the selected page",
     "totalCount": "total number of jobs",
-    "hasNextPage": true, // (boolean) | if there are a next page
-    "hasPreviousPage": true // (boolean) | if there are a previous page
-  },
+    "hasNextPage": true, // (boolean) | if there is a next page
+    "hasPreviousPage": true // (boolean) | if there is a previous page
+  }
 }
 ```
 
-### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid}/stats 🔴 
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid}/stats 🔴
 
-Auth: Recruiters
+- **Auth**: Recruiters
+- **Description**: Stats of the recruiter applicants in a specific job
+- **Difficulty**: Medium
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw6dwn)
 
-Description: Stats of the recruiter applicants in a specific job
+**Route Params**:
 
-Route Params:
-  - recruiterId: The Id of the recruiter
-  - jobId: The Id of the job
+- `recruiterId`: The Id of the recruiter
+- `jobId`: The Id of the job
 
-Difficulty: Medium
-
-Link to clickup: https://app.clickup.com/t/868aw6dwn
-
-Response:
+**Response**:
 
 ```json
 {
@@ -201,41 +195,36 @@ Response:
 }
 ```
 
-### POST /api/users-jobs/recruiters 🔴 
+### POST /api/users-jobs/recruiters 🔴
 
-Auth: Default authentication
+- **Auth**: Default authentication
+- **Description**: Post a new recruiter
+- **Difficulty**: Medium
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868avr57k)
 
-Description: Post a new recruiter
-
-Difficulty: Medium
-
-Link to clickup: https://app.clickup.com/t/868avr57k
-
-Data:
+**Response**:
 
 ```json
 {
-  "userId": "uuid of the user"
+  "userId": "uuid of the user",
   "name": "company name",
   "location": "company location",
   "profilePicture": "link"
 }
 ```
 
-### PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about 🔴 
+### PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about 🔴
 
-Auth: Recruiters
+- **Auth**: Recruiters
+- **Description**: Update recruiter description
+- **Difficulty**: Easy
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw6jyf)
 
-Description: Update recruiter description
+**Route Params**:
 
-Route Params:
-  - recruiterId: The Id of the recruiter
+- `recruiterId`: The Id of the recruiter
 
-Difficulty: Easy
-
-Link to clickup: https://app.clickup.com/t/868aw6jyf
-
-Data:
+**Response**:
 
 ```json
 {
@@ -245,32 +234,31 @@ Data:
 
 ## Developers
 
-### GET /api/users-jobs/developers/{developerId:guid}/applications 🔴 
+### GET /api/users-jobs/developers/{developerId:guid}/applications 🔴
 
-Auth: Developers
+- **Auth**: Developers
+- **Description**: Retrieve list of all Jobs applications of a developer with pagination
+- **Difficulty**: Very Hard
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw6pc3)
 
-Description: Retrieve list of all Jobs applications of a developer with pagination
+**Route Params**:
 
-Route Params:
-  - developerId: The Id of the developer
+- `developerId`: The Id of the developer
 
-Difficulty: Very Hard
+**Query Params**:
 
-Link to Clickup: https://app.clickup.com/t/868aw6pc3
+- `status`: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
+- `page`: (Default 1) actual pagination page
+- `pageSize`: (Default 10) actual pagination page size
 
-Query Params:
-  - status: "Published" | "Accepted" | "Rejected" | "Viewed" // (Default null) Optional
-  - page: (Default 1) actual pagination page
-  - pageSize: (Default 10) actual pagination page size
-
-Response:
+**Response**:
 
 ```jsonc
 {
   "items": [
     {
       "id": "uuid of application",
-      "status": "Application status", // `Published`,  `Viewed`, `Accepted`, `Rejected`
+      "status": "Application status", // `Published`, `Viewed`, `Accepted`, `Rejected`
       "jobId": "uuid of job",
       "jobTitle": "Title of the job",
       "recruiterId": "uuid of the recruiter of the job",
@@ -278,30 +266,28 @@ Response:
       "recruiterProfileUrl": "link url of the profile picture of the recruiter",
       "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
       "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
-    },
+    }
   ],
   "page": "selected page",
   "pageSize": "size of the selected page",
   "totalCount": "total number of jobs",
-  "hasNextPage": true, // (boolean) | if there are a next page
-  "hasPreviousPage": true // (boolean) | if there are a previous page
+  "hasNextPage": true, // (boolean) | if there is a next page
+  "hasPreviousPage": true // (boolean) | if there is a previous page
 }
 ```
 
-### GET /api/users-jobs/developers/{developerId:guid}/applications/stats 🔴 
+### GET /api/users-jobs/developers/{developerId:guid}/applications/stats 🔴
 
-Auth: Developers
+- **Auth**: Developers
+- **Description**: Stats of a developer by Id
+- **Difficulty**: Medium
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw6tcy)
 
-Description: Stats of a developer by Id
+**Route Params**:
 
-Route params:
-  - The Id of the develoepr
+- `developerId`: The Id of the developer
 
-Difficulty: Medium
-
-Link to Clickup: https://app.clickup.com/t/868aw6tcy
-
-Response:
+**Response**:
 
 ```json
 {
@@ -313,33 +299,30 @@ Response:
 }
 ```
 
-### POST /api/users-jobs/developers 🔴 
+### POST /api/users-jobs/developers 🔴
 
-Auth: Default authentication
+- **Auth**: Default authentication
+- **Description**: Post a new developer
+- **Difficulty**: Very Hard
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868accurv)
 
-Description: Post a new developer
-
-Difficulty: Very Hard
-
-Link to Clickup: https://app.clickup.com/t/868accurv
-
-Data:
+**Response**:
 
 ```jsonc
 {
   "userId": "uuid of user",
   "firstName": "firstName",
   "lastName": "LastName",
-  "modality": "Developer modality preferred", // `Remote`, `Hybrid`, `On Site`, 
+  "modality": "Developer modality preferred", // `Remote`, `Hybrid`, `On Site`
   "yearsOfExperience": 5, // max 20
-  "salaryExpected": 10.50, // (double) `salary expected per hour
+  "salaryExpected": 10.50, // (double) `salary expected per hour`
   "location": "location of developer",
-  "profilePicture": "developer profile picture url" // (Opcional) possible null
-  "portfolioUrl": "developer portfolio url", // (Opcional) possible null
+  "profilePicture": "developer profile picture url", // (Optional) possible null
+  "portfolioUrl": "developer portfolio url", // (Optional) possible null
   "specializationId": "uuid specialization",
   "skills": [
-    "uuid skills",
-    "uuid skills",
+    "uuid skill",
+    "uuid skill"
   ],
   "spokenLanguages": [
     "uuid of language",
@@ -348,19 +331,18 @@ Data:
 }
 ```
 
-### PATCH /api/users-jobs/developers/{developerId:guid}/description 🔴 
+### PATCH /api/users-jobs/developers/{developerId:guid}/description 🔴
 
-Auth: Developers
+- **Auth**: Developers
+- **Description**: Update developer description
+- **Difficulty**: Medium
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw6xkd)
 
-Description: Update developer description
+**Route Params**:
 
-Route Params:
-  - developerId: The id of the developer
+- `developerId`: The id of the developer
 
-Difficulty: Medium
-Link to clickup: https://app.clickup.com/t/868aw6xkd
-
-Data:
+**Response**:
 
 ```json
 {
@@ -370,21 +352,19 @@ Data:
 
 ## Jobs
 
-### GET /api/users-jobs/jobs 🟢 
+### GET /api/users-jobs/jobs 🟢
 
-Auth: Open
+- **Auth**: Open
+- **Description**: Retrieve list of all Jobs with pagination
+- **Difficulty**: Hard
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw7q30)
 
-Description: Retrieve list of all Jobs with pagination
+**Query Params**:
 
-Query Params:
-  - page: (Default 1) actual pagination page
-  - pageSize: (Default 10) actual pagination page size
+- `page`: (Default 1) actual pagination page
+- `pageSize`: (Default 10) actual pagination page size
 
-Difficulty: Hard
-
-Link to Clickup: https://app.clickup.com/t/868aw7q30
-
-Response:
+**Response**:
 
 ```jsonc
 {
@@ -393,167 +373,151 @@ Response:
        "id": "job uuid",
        "title": "job title",
        "salaryPerHour": 0.00, // (double) | job salary per hour
-       "schedule": "job schedule", //  `Full Time` | `Part Time`
+       "schedule": "job schedule", // `Full Time` | `Part Time`
        "modality": "job modality", // `Remote` | `On Site`
        "status": "job status", // `Open` | `In Progress` | `For Review` | `Done`
        "description": "job description", // string? | possible null
-       "location": "job location", // string? | posible null
+       "location": "job location", // string? | possible null
        "recruiterId": "job recruiter uuid",
-       "recruiterLogo": "job recruiter url logo", // string? | posible null
+       "recruiterLogo": "job recruiter url logo", // string? | possible null
        "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
        "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
-    },
+    }
   ],
   "page": "selected page",
   "pageSize": "size of the selected page",
   "totalCount": "total number of jobs",
-  "hasNextPage": true, // (boolean) | if there are a next page
-  "hasPreviousPage": true // (boolean) | if there are a previous page
+  "hasNextPage": true, // (boolean) | if there is a next page
+  "hasPreviousPage": true // (boolean) | if there is a previous page
 }
 ```
 
-### GET /api/users-jobs/jobs/{jobId:guid} 🟢 
+### GET /api/users-jobs/jobs/{jobId:guid} 🟢
 
-Auth: Open
+- **Auth**: Open
+- **Description**: Retrieve a Job with Id
+- **Difficulty**: Medium
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw7qcn)
 
-Description: Retrieve a Job with Id
+**Route Params**:
 
-Route Params:
-  - jobId: The id of the Job
+- `jobId`: The id of the Job
 
-Difficulty: Medium
-
-Link to Clickup: https://app.clickup.com/t/868aw7qcn
-
-Response:
+**Response**:
 
 ```jsonc
 {
   "id": "job uuid",
   "title": "job title",
   "salaryPerHour": 0.00, // (double) | job salary per hour
-  "schedule": "job schedule", //  `Full Time` | `Part Time`
+  "schedule": "job schedule", // `Full Time` | `Part Time`
   "modality": "job modality", // `Remote` | `On Site`
   "status": "job status", // `Open` | `In Progress` | `For Review` | `Done`
   "description": "job description", // string? | possible null
-  "location": "job location", // string? | posible null
+  "location": "job location", // string? | possible null
   "recruiterId": "job recruiter uuid",
-  "recruiterLogo": "job recruiter url logo", // string? | posible null
+  "recruiterLogo": "job recruiter url logo", // string? | possible null
   "createdAt": "2012-04-21T18:25:43-05:00", // Created at DateTime
   "updatedAt": "2012-04-21T18:25:43-05:00" // Updated at DateTime
 }
 ```
 
-### POST /api/users-jobs/jobs 🔴 
+### POST /api/users-jobs/jobs 🔴
 
-Auth: Recruiter
+- **Auth**: Recruiter
+- **Description**: Post a new job
+- **Difficulty**: Hard
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw7hjn)
 
-Description: Post a new job
-
-Difficulty: Hard
-
-Link to Clickup: https://app.clickup.com/t/868aw7hjn
-
-Data:
+**Response**:
 
 ```jsonc
 {
   "title": "job title",
-  "salaryPerHour": 75.0, // (double),
+  "salaryPerHour": 75.0, // (double)
   "schedule": "job schedule", // `Full Time` | `Part Time`
   "modality": "job modality", // `Remote` | `On Site`
-  "location": "job location here", // Optional possible null,
-  "description": "job description here", // Min 50 characters,
+  "location": "job location here", // Optional possible null
+  "description": "job description here", // Min 50 characters
   "skills": [
     "uuid skill",
     "uuid skill"
   ],
   "languages": ["uuid language", "uuid language"],
   "recruiterId": "Recruiter Id Job",
-  "specializationId": "Specialication Id Job"
+  "specializationId": "Specialization Id Job"
 }
 ```
 
-### POST /api/users-jobs/jobs/{jobId}/apply 🔴 
+### POST /api/users-jobs/jobs/{jobId}/apply 🔴
 
-Auth: Developer
+- **Auth**: Developer
+- **Description**: Apply to an existing job
+- **Difficulty**: Medium
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw7j4f)
 
-Description: Apply to a existent job
+**Route Params**:
 
-Route Params:
-  - jobId: The id of the Job
+- `jobId`: The id of the Job
 
-Difficulty: Normal
-
-Link to Clickup: https://app.clickup.com/t/868aw7j4f
-
-Data:
+**Response**:
 
 ```json
 {
-    "developerId": "uuid of developer"
+  "developerId": "uuid of developer"
 }
 ```
 
 ## Languages
 
-### GET /api/users-jobs/languages 🔴 
+### GET /api/users-jobs/languages 🔴
 
-Auth: Open
+- **Auth**: Open
+- **Description**: Retrieve list of all languages
+- **Difficulty**: Easy
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw7kya)
 
-Description: Retrieve list of all languages
-
-Difficulty: Easy
-
-Link to Clickup: https://app.clickup.com/t/868aw7kya
-
-Response:
+**Response**:
 
 ```json
-  [
-    {
-      "id": "uuid language",
-      "name": "language name",
-    }
-  ]
+[
+  {
+    "id": "uuid language",
+    "name": "language name"
+  }
+]
 ```
 
 ## Skills
 
-### GET /api/users-jobs/skills 🔴 
+### GET /api/users-jobs/skills 🔴
 
-Auth: Open
+- **Auth**: Open
+- **Description**: Retrieve list of all skills
+- **Difficulty**: Easy
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw7m8b)
 
-Description: Retrieve list of all skills
-
-Difficulty: Easy
-
-Link to Clickup: https://app.clickup.com/t/868aw7m8b
-
-Response:
+**Response**:
 
 ```json
 [
-    {
-      "id": "uuid skill",
-      "name": "skill name"
-    }
+  {
+    "id": "uuid skill",
+    "name": "skill name"
+  }
 ]
 ```
 
 ## Specializations
 
-### GET /api/users-jobs/specializations 🔴 
+### GET /api/users-jobs/specializations 🔴
 
-Auth: Open
+- **Auth**: Open
+- **Description**: Retrieve list of all specilizations
+- **Difficulty**: Easy
+- **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw7mk2)
 
-Description: Retrieve list of all specilizations
-
-Difficulty: Easy
-
-Link to Clickup: https://app.clickup.com/t/868aw7mk2
-
-Response:
+**Response**:
 
 ```json
 [
