@@ -82,7 +82,7 @@
 }
 ```
 
-### GET /api/users-jobs/recruiters/{recruiterId:guid}/jobs 🔴
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/jobs 🟢 
 
 - **Auth**: Open
 - **Description**: Retrieve a list of jobs of a recruiter with pagination
