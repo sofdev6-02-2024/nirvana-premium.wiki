@@ -439,7 +439,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 - **Difficulty**: Hard
 - **Link to Clickup**: [Clickup](https://app.clickup.com/t/868aw7hjn)
 
-**Response**:
+**Data**:
 
 ```jsonc
 {
