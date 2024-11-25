@@ -459,7 +459,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### POST /api/users-jobs/jobs/apply/{jobId} 🔴
+### POST /api/users-jobs/jobs/apply/{jobId} 🟢 
 
 - **Auth**: Developer
 - **Description**: Apply to an existing job
