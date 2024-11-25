@@ -223,7 +223,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about 🔴
+### PATCH /api/users-jobs/recruiters/{recruiterId:guid}/about 🟢
 
 - **Auth**: Recruiters
 - **Description**: Update recruiter description
@@ -341,7 +341,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### PATCH /api/users-jobs/developers/{developerId:guid}/description 🔴
+### PATCH /api/users-jobs/developers/{developerId:guid}/description 🟢
 
 - **Auth**: Developers
 - **Description**: Update developer description
