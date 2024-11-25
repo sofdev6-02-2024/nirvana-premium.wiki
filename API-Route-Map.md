@@ -43,7 +43,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 - **Difficulty**: Medium
 - **Link to Clickup**: [Clickup](https://app.clickup.com/t/868avr4h2)
 
-**Response**:
+**Data**:
 
 ```jsonc
 {
@@ -212,7 +212,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 - **Difficulty**: Medium
 - **Link to Clickup**: [Clickup](https://app.clickup.com/t/868avr57k)
 
-**Response**:
+**Data**:
 
 ```json
 {
@@ -234,7 +234,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 
 - `recruiterId`: The Id of the recruiter
 
-**Response**:
+**Data**:
 
 ```json
 {
@@ -316,7 +316,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 - **Difficulty**: Very Hard
 - **Link to Clickup**: [Clickup](https://app.clickup.com/t/868accurv)
 
-**Response**:
+**Data**:
 
 ```jsonc
 {
@@ -352,7 +352,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 
 - `developerId`: The id of the developer
 
-**Response**:
+**Data**:
 
 ```json
 {
@@ -459,7 +459,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### POST /api/users-jobs/jobs/{jobId}/apply 🔴
+### POST /api/users-jobs/jobs/apply/{jobId} 🔴
 
 - **Auth**: Developer
 - **Description**: Apply to an existing job
@@ -470,7 +470,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 
 - `jobId`: The id of the Job
 
-**Response**:
+**Data**:
 
 ```json
 {
