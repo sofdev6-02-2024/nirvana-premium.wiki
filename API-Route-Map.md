@@ -432,7 +432,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### POST /api/users-jobs/jobs 🔴
+### POST /api/users-jobs/jobs 🟢 
 
 - **Auth**: Recruiter
 - **Description**: Post a new job
