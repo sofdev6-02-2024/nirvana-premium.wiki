@@ -136,7 +136,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid} 🔴
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid} 🟢 
 
 - **Auth**: Recruiters
 - **Description**: Retrieve list of all Jobs applicants of a recruiter with pagination
@@ -181,7 +181,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid}/stats 🔴
+### GET /api/users-jobs/recruiters/{recruiterId:guid}/applicants/{jobId:guid}/stats 🟢 
 
 - **Auth**: Recruiters
 - **Description**: Stats of the recruiter applicants in a specific job
@@ -244,7 +244,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 
 ## Developers
 
-### GET /api/users-jobs/developers/{developerId:guid}/applications 🔴
+### GET /api/users-jobs/developers/{developerId:guid}/applications 🟢 
 
 - **Auth**: Developers
 - **Description**: Retrieve list of all Jobs applications of a developer with pagination
@@ -285,7 +285,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### GET /api/users-jobs/developers/{developerId:guid}/applications/stats 🔴
+### GET /api/users-jobs/developers/{developerId:guid}/applications/stats 🟢 
 
 - **Auth**: Developers
 - **Description**: Stats of a developer by Id
