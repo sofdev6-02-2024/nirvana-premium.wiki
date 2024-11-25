@@ -308,7 +308,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### POST /api/users-jobs/developers 🔴
+### POST /api/users-jobs/developers 🟢 
 
 - **Auth**: Default authentication
 - **Description**: Post a new developer
