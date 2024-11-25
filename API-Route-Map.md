@@ -36,7 +36,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### POST /api/users-jobs/users 🔴
+### POST /api/users-jobs/users 🟢 
 
 - **Auth**: Open
 - **Description**: Post a new user
@@ -205,7 +205,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 }
 ```
 
-### POST /api/users-jobs/recruiters 🔴
+### POST /api/users-jobs/recruiters 🟢 
 
 - **Auth**: Default authentication
 - **Description**: Post a new recruiter
