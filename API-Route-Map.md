@@ -267,7 +267,6 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 {
   "items": [
     {
-      "id": "uuid of application",
       "status": "Application status", // `Published`, `Viewed`, `Accepted`, `Rejected`
       "jobId": "uuid of job",
       "jobTitle": "Title of the job",
