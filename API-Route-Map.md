@@ -12,7 +12,7 @@ eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDIyMkFBQSIsImtpZCI6Imluc18ycEZ2Y3JTS1hv
 
 ## Users
 
-### GET /api/users-jobs/users/{identityId} :green_circle: 
+### GET /api/users-jobs/users/{identityId} 🟢 
 
 - **Auth**: Default Authentication
 - **Description**: Get User by Identity Id
