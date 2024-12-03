@@ -21,7 +21,7 @@ developerId: The id of the Developer
 }
 ```
 
-### PATCH /api/users-jobs/jobs/status/{jobId:guid}
+### PATCH /api/users-jobs/jobs/status/{jobId:guid} 🔴 
 
 **Data:**
 
@@ -47,11 +47,35 @@ developerId: THe id of the developer
 
 ```json
 {
-
+  "id": "uuid of the developer",
+  "name": "the name of the developer",
+  "lastName": "the last name of the developer",
+  "yearsOfExperience": 5,
+  "salaryPerHourExpected": 100,
+  "location": "the location of the developer",
+  "portfolioUrl": "the url of the portfolio url",
+  "profilePictureUrl": "the url of the profile picture",
+  "description": "the description",
+  "specialization": {
+    "id": "the id of the specialization",
+    "name": "the name of the specialization"
+  },
+  "skills": [
+    {
+      "id": "the id of the skill",
+      "name": "the name of the skill"
+    },
+  ],
+  "spokenLanguages": [
+    {
+      "id": "the id of the language",
+      "name": "the name of the language"
+    },
+  ]
 }
 ```
 
-### GET /api/users-jobs/developers/
+### GET /api/users-jobs/developers/ 🔴 
 
 Get all developers with pagination
 
