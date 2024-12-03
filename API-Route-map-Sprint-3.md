@@ -4,6 +4,10 @@
 
 ### GET /api/users-jobs/jobs/{jobId:guid}/developer/{developerId:guid} 🔴 
 
+**Auth:**
+
+Only develoeprs
+
 **Description:**
 
 Get if the developer already apply or not to a job
@@ -22,6 +26,10 @@ developerId: The id of the Developer
 ```
 
 ### PATCH /api/users-jobs/jobs/status/{jobId:guid} 🔴 
+
+**Auth:**
+
+Default Authentication
 
 **Data:**
 
