@@ -2,7 +2,7 @@
 
 ## Jobs
 
-### GET /api/users-jobs/jobs/{jobId:guid}/developer/{developerId:guid} 🔴 
+### GET /api/users-jobs/jobs/{jobId:guid}/developer/{developerId:guid} 🟢 
 
 **Auth:**
 
@@ -25,7 +25,7 @@ developerId: The id of the Developer
 }
 ```
 
-### PATCH /api/users-jobs/jobs/status/{jobId:guid} 🔴 
+### PATCH /api/users-jobs/jobs/status/{jobId:guid} 🟢 
 
 **Auth:**
 
@@ -42,7 +42,7 @@ Default Authentication
 
 ## Developer
 
-### GET /api/users-jobs/developers/{developerId:guid} 🔴 
+### GET /api/users-jobs/developers/{developerId:guid} 🟢 
 
 **Auth:**
 
@@ -89,7 +89,7 @@ developerId: THe id of the developer
 }
 ```
 
-### GET /api/users-jobs/developers/ 🔴 
+### GET /api/users-jobs/developers/ 🟢 
 
 **Auth:**
 
