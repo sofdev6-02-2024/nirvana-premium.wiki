@@ -6,7 +6,7 @@
 
 **Auth:**
 
-Only develoeprs
+Only developers
 
 **Description:**
 
@@ -43,6 +43,12 @@ Default Authentication
 ## Developer
 
 ### GET /api/users-jobs/developers/{developerId:guid} 🔴 
+
+**Auth:**
+
+No authentication needed
+
+**Description:**
 
 Get a developer by Id
 
@@ -85,7 +91,15 @@ developerId: THe id of the developer
 
 ### GET /api/users-jobs/developers/ 🔴 
 
+**Auth:**
+
+No authentication needed
+
+**Description:**
+
 Get all developers with pagination
+
+**Response:**
 
 ```json
 {
